@@ -110,7 +110,7 @@ ANTHROPIC_API_KEY=sk-... promptel run ticket-summary.prompt --set input="Login f
 ![promptel run with --model mock returning JSON that matches the prompt's output schema](https://raw.githubusercontent.com/agentskillspro/promptel/main/.github/assets/run.png)
 
 `mock` answers offline for free. Real providers: `anthropic/…`, `openai/…`, `groq/…`,
-`openrouter/…`, `ollama/…`, or any OpenAI-compatible API with `--base-url`. Keys only ever come
+`openrouter/…`, `gemini/…`, `ollama/…`, or any OpenAI-compatible API with `--base-url`. Keys only ever come
 from environment variables. With an `output` schema the answer is parsed and checked, and exit
 code 4 tells you it didn't match. `--dry-run` shows the exact HTTP body without sending it.
 
